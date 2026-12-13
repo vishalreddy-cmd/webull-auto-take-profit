@@ -1,0 +1,8 @@
+config.ini
+conf/
+token/
+ledger.json
+*.log
+*.log.*
+__pycache__/
+autotp_us_old.py
