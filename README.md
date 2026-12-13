@@ -99,4 +99,4 @@ python -m unittest -v
 
 ## License
 
-No license has been chosen yet. Until one is added, default copyright applies.
+[MIT](LICENSE). You may use, copy, modify and share this code under that license. It comes with no warranty. Trading involves risk, and you alone are responsible for any orders placed with it.
